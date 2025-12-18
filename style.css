@@ -1,0 +1,15 @@
+.最大標題{
+    margin: 10px 70vw 10px 10px;
+    background-color : rgb(198, 245, 225);
+    text-align: center;
+}
+
+.哪一餐{
+    border: 3px solid rgb(66, 185, 189); 
+    border-radius: 20px;
+    margin: 10px 90vw 10px 10px;
+    text-align: center;
+}
+* {
+  background: rgb(252, 247, 228);
+}
